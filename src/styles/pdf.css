@@ -1,0 +1,51 @@
+/* Estilos para a camada de texto do PDF */
+.react-pdf__Page {
+  position: relative;
+  margin: 0 auto;
+  background: white;
+}
+
+.react-pdf__Page__textContent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  opacity: 1;
+  line-height: 1;
+  user-select: text;
+  cursor: text;
+  pointer-events: auto;
+}
+
+.react-pdf__Page__textContent span {
+  color: transparent;
+  position: absolute;
+  white-space: pre;
+  cursor: pointer;
+  transform-origin: 0% 0%;
+  user-select: text;
+  transition: background-color 0.2s ease;
+}
+
+/* Destacar texto ao passar o mouse */
+.react-pdf__Page__textContent span:hover {
+  background-color: rgba(102, 126, 234, 0.35);
+}
+
+/* Texto selecionado */
+.react-pdf__Page__textContent ::selection {
+  background: rgba(102, 126, 234, 0.4);
+  color: transparent;
+}
+
+.react-pdf__Page__canvas {
+  display: block;
+  user-select: none;
+}
+
+/* Remover borda de anotações */
+.react-pdf__Page__annotations {
+  display: none;
+}
